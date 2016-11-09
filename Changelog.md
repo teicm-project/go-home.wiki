@@ -41,3 +41,15 @@
 - Προσθήκη σωστού background στο AboutActivity.java
 - Διόρθωση στο IntroActivity.java ώστε να μην κρύβεται το κουμπί πίσω από το navbar
 - Προσθήκη γραμμής στα dependacies στο build.gradle για διόρθωση error
+
+0.7.0 (9-11-2016)
+----------------
+
+- Προσθήκη του RegisterActivity για την εγγραφή των χρηστών
+- Δημιουργήθηκε το Register_Activity.java
+
+0.7.1 (9-11-2016)
+----------------
+
+- Μετανομασία του Register_Activity.java σε RegisterActivity.java
+- Μικροδιορθώσεις σε UI ώστε να ταιριάζει με του LoginActivity.java
