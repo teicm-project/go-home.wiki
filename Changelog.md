@@ -53,3 +53,8 @@
 
 - Μετανομασία του Register_Activity.java σε RegisterActivity.java
 - Μικροδιορθώσεις σε UI ώστε να ταιριάζει με του LoginActivity.java
+
+0.7.2 (10-11-2016)
+----------------
+
+- Έξτρα έλεγχος στο RegisterActivity ώστε το Username και το Password να μην είναι κενά
