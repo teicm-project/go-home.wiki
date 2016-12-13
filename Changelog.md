@@ -151,3 +151,13 @@
 - Αλλαγές στον κώδικα του ScenarioActivity για σωστή προβολή των ιστοριών
 - Αλλαγή εικονιδίου των markers
 - Μέθοδος testing για την μέθοδο DeleteMarkers() της βάσης DbCredentials
+
+0.20.1 (9-12-2016)
+----------------
+
+- Κάποιες διορθώσεις σε ItemsActivity και ProfileActivity
+
+0.20.2 (13-12-2016)
+----------------
+
+- Προστέθηκαν 3 testing ItemsActivityIntergrationTest.java, ProfileActivityIntergrationTest.java, RegisterActivityIntergratrionTest.java
