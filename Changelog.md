@@ -161,3 +161,10 @@
 ----------------
 
 - Προστέθηκαν 3 testing ItemsActivityIntergrationTest.java, ProfileActivityIntergrationTest.java, RegisterActivityIntergratrionTest.java
+
+0.21.0 (14-12-2016)
+----------------
+
+- Προσθήκη αρχικής εικόνας για την εφαρμογή
+- Εισαγωγή εικόνας στο activity_main
+- Διόρθωση ονόματος στο activity_about.
