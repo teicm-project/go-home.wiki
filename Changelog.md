@@ -172,5 +172,11 @@
 0.22.0 (20-12-2016)
 ----------------
 
-- Δυό μέθοδοι testing για LoginActivity
-- Μέθοδος testing για ScenarioActivity
+- Δυό μέθοδοι testing για LoginActivity.
+- Μέθοδος testing για ScenarioActivity.
+
+0.23.0 (20-12-2016)
+----------------
+- Κώδικας στο ScenarioActivity για σωστή εμφάνιση των marker κατά την διάρκεια της ιστορίας.
+- Λίγες αλλαγές στο xml του ScenarioActivity.
+- Προσθήκη των σωστών marker στο MainActivity.
