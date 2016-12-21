@@ -177,6 +177,28 @@
 
 0.23.0 (20-12-2016)
 ----------------
+
 - Κώδικας στο ScenarioActivity για σωστή εμφάνιση των marker κατά την διάρκεια της ιστορίας.
 - Λίγες αλλαγές στο xml του ScenarioActivity.
 - Προσθήκη των σωστών marker στο MainActivity.
+
+0.24.0 (21-12-2016)
+----------------
+
+- JUnit Tests για τις κλάσεις Inventory, Markers και DBCredential.
+
+0.25.0 (21-12-2016)
+----------------
+
+- Μέθοδος testing για το AboutActivity.
+
+0.27.0 (21-12-2016)
+----------------
+
+- Instrumented Tests για την κλάση DBCredential.
+
+0.28.0 (21-12-2016)
+----------------
+
+- jUnit και Espresso UI testing για Progressbar.
+- Προστέθηκαν ήχοι σε διάφορα σημεία.
